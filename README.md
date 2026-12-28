@@ -18,23 +18,11 @@ A beginner SOC / Blue Team home lab: scanning a target, connecting to it over SS
 
 **Software and tools:** VMware Workstation, Ping, Nmap 7.99, OpenSSH, grep
 
-```mermaid
-flowchart LR
-    K["Kali Linux<br/>192.168.232.137"] -->|"Ping, Nmap, SSH"| M["Metasploitable 2<br/>192.168.232.135"]
-    M --> L["/var/log/auth.log"]
-    L --> A["Log analysis with grep"]
-```
+![Lab setup: Kali connects to Metasploitable, then auth.log is analysed](screenshots/lab-setup.png)
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A[Check connectivity] --> B[Scan services]
-    B --> C[Try SSH login]
-    C --> D[Fix host-key error]
-    D --> E[Log in successfully]
-    E --> F[Check authentication logs]
-```
+![Workflow](screenshots/workflow.png)
 
 ## 1. Connectivity Test
 
